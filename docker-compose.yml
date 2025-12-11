@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: postgres:18.1
+    ports:
+      - 5431:5432
+    environment:
+      POSTGRES_DB: book-store
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: admin
